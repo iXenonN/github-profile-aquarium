@@ -41,7 +41,7 @@ python githubAquarium.py --demo --seed 42
 | `--max-fish` | `35` | Maximum number of fish rendered at once |
 | `--seed` | `None` | Optional integer seed for reproducible layouts |
 | `--demo` | `False` | Use sample usernames without calling the GitHub API |
-| `--no-badge` | `False` | Hide the top-right follower count pill |
+| `--badge` | `False` | Show the top-right follower count pill |
 
 ## 🤖 Automatic Daily Updates
 

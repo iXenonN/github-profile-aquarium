@@ -22,7 +22,7 @@ ET.register_namespace("", SVG_NS)
 # Safe swimming bounds inside the 960x540 aquarium tank (x: 24..936, y: 64..516).
 SWIM_X_MIN = 96.0
 SWIM_X_MAX = 864.0
-SWIM_Y_MIN = 152.0
+SWIM_Y_MIN = 136.0
 SWIM_Y_MAX = 418.0
 
 DEMO_FOLLOWERS = [
@@ -241,7 +241,7 @@ def build_aquarium_svg(
     username: str,
     total_followers: int,
     rng: random.Random,
-    show_badge: bool = True,
+    show_badge: bool = False,
 ) -> str:
     """Assemble the complete animated SVG aquarium."""
     if "/* FISH_STYLES */" not in bg_svg or "<!-- FISH_LAYER -->" not in bg_svg:
@@ -526,9 +526,9 @@ def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
         help="Use sample usernames instead of calling the GitHub API",
     )
     parser.add_argument(
-        "--no-badge",
+        "--badge",
         action="store_true",
-        help="Omit the corner follower count badge",
+        help="Show the top-right follower count badge",
     )
     return parser.parse_args(argv)
 
@@ -569,7 +569,7 @@ def main(argv: List[str] | None = None) -> int:
         username=args.username,
         total_followers=total_followers,
         rng=rng,
-        show_badge=not args.no_badge,
+        show_badge=args.badge,
     )
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
