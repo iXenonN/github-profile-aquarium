@@ -159,10 +159,6 @@
     /* FISH_STYLES */
   </style>
 
-  <!-- Outer frame card -->
-  <rect x="0" y="0" width="960" height="540" rx="20" fill="#161E2E"/>
-  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="19.5" fill="none" stroke="#28354D" stroke-width="1.5"/>
-
   <!-- Suspended LED light bar fixture -->
   <line x1="315" y1="34" x2="315" y2="66" stroke="#CBD5E1" stroke-width="2" stroke-opacity="0.8"/>
   <line x1="645" y1="34" x2="645" y2="66" stroke="#CBD5E1" stroke-width="2" stroke-opacity="0.8"/>
