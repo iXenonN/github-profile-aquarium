@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="GitHub Followers Aquarium">
+  <defs>
+    <clipPath id="tank-clip">
+      <rect x="24" y="64" width="912" height="452" rx="10"/>
+    </clipPath>
+
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2797B0"/>
+      <stop offset="42%" stop-color="#1A6F8C"/>
+      <stop offset="78%" stop-color="#114668"/>
+      <stop offset="100%" stop-color="#0A2342"/>
+    </linearGradient>
+
+    <linearGradient id="surface-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7EE8EE" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#45C4D0" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#289BB2" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <linearGradient id="ray-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B8F7FF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7CE5F4" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#2A9AB4" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wall-left-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D5C70" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#198299" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="wall-right-grad" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0D5C70" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#198299" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="sand-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2C078"/>
+      <stop offset="100%" stop-color="#DCA059"/>
+    </linearGradient>
+
+    <linearGradient id="sand-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBD38D"/>
+      <stop offset="100%" stop-color="#E7B368"/>
+    </linearGradient>
+
+    <linearGradient id="sand-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE8B6"/>
+      <stop offset="100%" stop-color="#F5CA82"/>
+    </linearGradient>
+
+    <linearGradient id="led-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="55%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+
+    <linearGradient id="led-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A5F3FC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="glass-sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#CFFAFE" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="rim-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EE8D7C"/>
+      <stop offset="100%" stop-color="#D46958"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .ray {
+      transform-box: fill-box;
+      transform-origin: 50% 0%;
+      animation: ray-shimmer 7s ease-in-out infinite;
+    }
+    .ray-2 { animation-duration: 9s; animation-delay: -2.4s; }
+    .ray-3 { animation-duration: 8.2s; animation-delay: -4.1s; }
+    .ray-4 { animation-duration: 10.2s; animation-delay: -1.7s; }
+
+    @keyframes ray-shimmer {
+      0%, 100% { opacity: 0.48; }
+      50% { opacity: 0.92; }
+    }
+
+    .surface-ripple {
+      animation: surface-drift 8s ease-in-out infinite;
+    }
+    .surface-ripple-2 {
+      animation: surface-drift 10.5s ease-in-out infinite reverse;
+      animation-delay: -3s;
+    }
+    .surface-ripple-3 {
+      animation: surface-drift 12s ease-in-out infinite;
+      animation-delay: -5.5s;
+    }
+    @keyframes surface-drift {
+      0%, 100% { transform: translateX(-14px); opacity: 0.45; }
+      50% { transform: translateX(14px); opacity: 0.72; }
+    }
+
+    .sway-slow {
+      animation: sway-a 7.2s ease-in-out infinite;
+    }
+    .sway-med {
+      animation: sway-b 5.4s ease-in-out infinite;
+    }
+    .sway-coral {
+      animation: sway-c 8.5s ease-in-out infinite;
+    }
+    @keyframes sway-a {
+      0%, 100% { transform: rotate(-2.4deg); }
+      50% { transform: rotate(2.8deg); }
+    }
+    @keyframes sway-b {
+      0%, 100% { transform: rotate(2.6deg); }
+      50% { transform: rotate(-3.2deg); }
+    }
+    @keyframes sway-c {
+      0%, 100% { transform: rotate(-1.6deg); }
+      50% { transform: rotate(1.8deg); }
+    }
+
+    .bubble {
+      animation: bubble-rise 8s linear infinite;
+    }
+    @keyframes bubble-rise {
+      0% { transform: translateY(0px) translateX(0px) scale(0.75); opacity: 0; }
+      10% { opacity: 0.7; }
+      35% { transform: translateY(-120px) translateX(5px) scale(0.9); opacity: 0.65; }
+      65% { transform: translateY(-240px) translateX(-4px) scale(1.0); opacity: 0.55; }
+      90% { opacity: 0.35; }
+      100% { transform: translateY(-370px) translateX(3px) scale(1.08); opacity: 0; }
+    }
+
+    .fish-tail {
+      animation: tail-wag 0.85s ease-in-out infinite;
+    }
+    @keyframes tail-wag {
+      0%, 100% { transform: rotate(-8deg); }
+      50% { transform: rotate(8deg); }
+    }
+
+    .fish-label text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1px;
+      fill: #F8FAFC;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+
+    /* FISH_STYLES */
+  </style>
+
+  <!-- Outer frame card -->
+  <rect x="0" y="0" width="960" height="540" rx="20" fill="#161E2E"/>
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="19.5" fill="none" stroke="#28354D" stroke-width="1.5"/>
+
+  <!-- Suspended LED light bar fixture -->
+  <line x1="315" y1="34" x2="315" y2="66" stroke="#CBD5E1" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="645" y1="34" x2="645" y2="66" stroke="#CBD5E1" stroke-width="2" stroke-opacity="0.8"/>
+  <polygon points="184,33 776,33 886,66 74,66" fill="url(#led-glow)"/>
+  <rect x="170" y="18" width="620" height="16" rx="8" fill="url(#led-body)"/>
+  <rect x="176" y="19" width="608" height="4" rx="2" fill="#F1F5F9" fill-opacity="0.6"/>
+  <rect x="190" y="31" width="580" height="3.5" rx="1.75" fill="#A5F3FC"/>
+
+  <!-- Aquarium tank clipped interior -->
+  <g clip-path="url(#tank-clip)">
+    <!-- Deep ocean water gradient -->
+    <rect x="24" y="64" width="912" height="452" fill="url(#water-grad)"/>
+
+    <!-- Perspective side glass walls -->
+    <polygon points="24,64 78,100 78,478 24,504" fill="url(#wall-left-grad)"/>
+    <polygon points="936,64 882,100 882,478 936,504" fill="url(#wall-right-grad)"/>
+
+    <!-- Volumetric light rays -->
+    <polygon class="ray" points="160,96 290,96 420,490 220,490" fill="url(#ray-grad)"/>
+    <polygon class="ray ray-2" points="355,96 480,96 580,490 390,490" fill="url(#ray-grad)"/>
+    <polygon class="ray ray-3" points="540,96 675,96 760,490 560,490" fill="url(#ray-grad)"/>
+    <polygon class="ray ray-4" points="730,96 815,96 865,490 740,490" fill="url(#ray-grad)"/>
+
+    <!-- Water surface perspective plane -->
+    <rect x="24" y="64" width="912" height="9" fill="#0F6B7E" fill-opacity="0.9"/>
+    <polygon points="24,72 936,72 882,100 78,100" fill="url(#surface-grad)"/>
+    <g>
+      <ellipse class="surface-ripple" cx="240" cy="84" rx="82" ry="4.5" fill="#CFFAFE" fill-opacity="0.55"/>
+      <ellipse class="surface-ripple-2" cx="495" cy="80" rx="108" ry="5" fill="#E0F9FC" fill-opacity="0.52"/>
+      <ellipse class="surface-ripple-3" cx="730" cy="89" rx="74" ry="4" fill="#CFFAFE" fill-opacity="0.48"/>
+      <ellipse class="surface-ripple-2" cx="370" cy="93" rx="58" ry="3.2" fill="#A5F3FC" fill-opacity="0.48"/>
+      <ellipse class="surface-ripple" cx="625" cy="86" rx="64" ry="3.4" fill="#E0F9FC" fill-opacity="0.45"/>
+    </g>
+    <line x1="78" y1="100" x2="882" y2="100" stroke="#A5F3FC" stroke-opacity="0.35" stroke-width="1.2"/>
+
+    <!-- Far background reef rock silhouettes -->
+    <path d="M55,480 C70,415 110,382 162,390 C215,398 242,438 280,478 Z" fill="#123D5D" fill-opacity="0.72"/>
+    <path d="M235,485 C260,445 305,432 348,448 C378,459 398,475 420,486 Z" fill="#15476B" fill-opacity="0.55"/>
+    <path d="M645,485 C675,442 720,425 765,435 C815,446 855,415 905,438 L920,488 Z" fill="#123D5D" fill-opacity="0.72"/>
+
+    <!-- Distant muted seagrass silhouettes -->
+    <path d="M505,478 C496,440 508,408 500,378 C510,398 518,432 515,478 Z" fill="#1B5674" fill-opacity="0.5"/>
+    <path d="M522,478 C532,445 524,415 538,388 C538,415 538,446 532,478 Z" fill="#1B5674" fill-opacity="0.46"/>
+    <path d="M695,480 C688,430 705,375 692,320 C708,358 716,422 708,480 Z" fill="#1B5674" fill-opacity="0.52"/>
+    <path d="M718,480 C726,420 714,365 734,308 C734,358 738,425 728,480 Z" fill="#1D5E7D" fill-opacity="0.48"/>
+
+    <!-- Midground animated seaweed & coral fronds (LEFT) -->
+    <g class="sway-coral" style="transform-origin: 122px 475px;">
+      <path d="M122,475 C106,422 134,370 112,316 C100,286 116,250 105,222 C122,248 118,285 129,318 C148,370 124,424 134,475 Z" fill="#E76F51"/>
+      <path d="M129,472 C142,425 130,378 148,334 C156,314 146,282 152,262 C158,286 164,316 155,342 C140,382 150,425 138,472 Z" fill="#F4845F"/>
+      <path d="M118,468 C94,428 102,380 86,338 C80,322 88,298 84,282 C96,302 96,326 104,352 C116,388 108,430 125,468 Z" fill="#D95D39" fill-opacity="0.9"/>
+    </g>
+
+    <g class="sway-slow" style="transform-origin: 245px 482px;">
+      <path d="M242,482 C226,412 248,342 222,272 C211,244 218,205 204,178 C226,204 228,242 238,278 C264,348 242,415 256,482 Z" fill="#2A9D8F"/>
+      <path d="M254,482 C268,425 252,356 276,294 C285,270 278,242 288,220 C294,248 298,276 287,308 C266,364 282,426 266,482 Z" fill="#3EB489"/>
+      <path d="M236,480 C205,436 202,382 178,340 C196,362 216,408 244,474 Z" fill="#52B788"/>
+      <path d="M266,482 C292,438 308,392 318,344 C324,376 312,432 278,482 Z" fill="#2A9D8F" fill-opacity="0.92"/>
+    </g>
+
+    <g class="sway-med" style="transform-origin: 185px 480px;">
+      <path d="M180,480 C166,435 186,390 168,345 C182,366 196,418 190,480 Z" fill="#349E7C"/>
+      <path d="M192,480 C206,438 198,392 212,358 C216,395 212,442 200,480 Z" fill="#52B788" fill-opacity="0.9"/>
+    </g>
+
+    <!-- Midground animated seaweed & coral fronds (RIGHT) -->
+    <g class="sway-slow" style="transform-origin: 760px 482px;">
+      <path d="M756,482 C740,418 762,352 742,292 C734,268 742,238 734,218 C752,242 754,274 762,302 C780,360 760,420 770,482 Z" fill="#2A9D8F"/>
+      <path d="M770,482 C786,428 776,374 794,322 C800,302 796,278 804,260 C810,286 812,314 802,340 C786,386 794,432 782,482 Z" fill="#3EB489"/>
+    </g>
+
+    <g class="sway-coral" style="transform-origin: 842px 476px;">
+      <path d="M840,476 C830,430 854,386 838,342 C832,324 842,302 835,286 C850,306 850,328 855,352 C868,396 846,434 852,476 Z" fill="#F4A261"/>
+      <path d="M852,476 C872,440 870,396 888,362 C895,348 892,332 898,318 C902,342 900,368 886,396 C872,424 878,452 862,476 Z" fill="#FFB703"/>
+      <path d="M832,474 C808,438 818,396 804,362 C818,382 828,418 842,470 Z" fill="#E9C46A"/>
+    </g>
+
+    <!-- Back sand dune -->
+    <path d="M24,472 C145,452 250,476 380,468 C510,460 635,478 755,456 C835,442 895,456 936,464 L936,512 L24,512 Z" fill="url(#sand-back)"/>
+
+    <!-- Midground small pebbles & teal rock accents -->
+    <ellipse cx="348" cy="466" rx="44" ry="26" fill="#2A6F8E"/>
+    <ellipse cx="342" cy="461" rx="34" ry="18" fill="#3B87A6" fill-opacity="0.65"/>
+    <path d="M200,480 C205,452 232,442 260,446 C288,450 302,468 308,484 Z" fill="#1D4E6E"/>
+    <path d="M740,476 C755,436 792,422 835,432 C868,440 890,462 902,482 Z" fill="#2B889E"/>
+    <path d="M754,468 C768,442 798,432 828,438 C848,442 862,452 872,464 C832,450 788,452 754,468 Z" fill="#46AEC2" fill-opacity="0.55"/>
+
+    <!-- Background rising bubbles -->
+    <g>
+      <circle class="bubble" cx="310" cy="455" r="4.2" fill="#E0F9FC" fill-opacity="0.62" style="animation-duration: 7.4s; animation-delay: -1.2s;"/>
+      <circle class="bubble" cx="318" cy="468" r="2.6" fill="#FFFFFF" fill-opacity="0.58" style="animation-duration: 6.1s; animation-delay: -4.1s;"/>
+      <circle class="bubble" cx="304" cy="462" r="3.4" fill="#CFFAFE" fill-opacity="0.55" style="animation-duration: 8.6s; animation-delay: -5.8s;"/>
+
+      <circle class="bubble" cx="658" cy="460" r="5" fill="#E0F9FC" fill-opacity="0.6" style="animation-duration: 8.2s; animation-delay: -0.6s;"/>
+      <circle class="bubble" cx="668" cy="472" r="3.1" fill="#FFFFFF" fill-opacity="0.62" style="animation-duration: 6.8s; animation-delay: -3.2s;"/>
+      <circle class="bubble" cx="649" cy="465" r="3.8" fill="#CFFAFE" fill-opacity="0.55" style="animation-duration: 9.4s; animation-delay: -6.4s;"/>
+      <circle class="bubble" cx="662" cy="470" r="2.3" fill="#FFFFFF" fill-opacity="0.55" style="animation-duration: 5.7s; animation-delay: -2.1s;"/>
+
+      <circle class="bubble" cx="778" cy="452" r="4.5" fill="#E0F9FC" fill-opacity="0.58" style="animation-duration: 7.9s; animation-delay: -3.7s;"/>
+      <circle class="bubble" cx="788" cy="466" r="2.9" fill="#FFFFFF" fill-opacity="0.58" style="animation-duration: 6.5s; animation-delay: -0.9s;"/>
+      <circle class="bubble" cx="770" cy="460" r="3.2" fill="#CFFAFE" fill-opacity="0.5" style="animation-duration: 8.9s; animation-delay: -4.8s;"/>
+
+      <circle class="bubble" cx="152" cy="458" r="3.6" fill="#E0F9FC" fill-opacity="0.56" style="animation-duration: 8.3s; animation-delay: -2.9s;"/>
+      <circle class="bubble" cx="160" cy="470" r="2.4" fill="#FFFFFF" fill-opacity="0.54" style="animation-duration: 6.3s; animation-delay: -5.3s;"/>
+    </g>
+
+    <!-- FISH LAYER: Fish swim in front of background kelp & behind foreground reef -->
+    <g id="fish-layer">
+      <!-- FISH_LAYER -->
+    </g>
+
+    <!-- Foreground spiky orange sea anemone (center, echoing aquarium.jpg) -->
+    <g transform="translate(480, 476)">
+      <path d="M-46,10 L-58,-18 L-34,-2 L-40,-34 L-22,-8 L-20,-42 L-8,-10 L0,-46 L8,-10 L20,-42 L22,-8 L40,-34 L34,-2 L58,-18 L46,10 Z" fill="#F77F00"/>
+      <path d="M-36,10 L-44,-14 L-26,-2 L-28,-28 L-14,-6 L-12,-34 L-4,-6 L4,-36 L10,-6 L22,-30 L20,-4 L38,-18 L32,10 Z" fill="#FB8500"/>
+      <path d="M-24,10 L-22,-10 L-10,-2 L-6,-22 L2,-2 L12,-20 L14,-2 L26,-10 L24,10 Z" fill="#FFB703" fill-opacity="0.72"/>
+    </g>
+
+    <!-- Foreground vibrant coral-red branching coral (right-center) -->
+    <g transform="translate(652, 472)">
+      <path d="M-4,16 C-6,-18 -20,-40 -34,-54 C-37,-57 -32,-63 -28,-59 C-17,-49 -7,-35 -4,-22 C-3,-46 6,-72 22,-92 C25,-96 31,-91 27,-86 C17,-74 10,-57 8,-44 C18,-51 28,-54 38,-54 C43,-54 43,-46 37,-46 C26,-46 15,-40 7,-28 C6,-15 8,0 10,16 Z" fill="#EF476F"/>
+      <path d="M-2,14 C-12,-8 -26,-18 -40,-20 C-44,-21 -43,-28 -38,-27 C-24,-25 -10,-15 0,0 Z" fill="#E63946"/>
+    </g>
+
+    <!-- Foreground coral accents (left) -->
+    <g transform="translate(96, 474)">
+      <path d="M0,12 C-8,-14 -24,-30 -40,-38 C-44,-40 -40,-47 -35,-44 C-22,-37 -10,-26 -3,-14 C-5,-36 2,-58 14,-74 C17,-78 24,-73 20,-68 C11,-56 6,-39 6,-22 C16,-32 28,-38 40,-40 C45,-41 46,-33 40,-32 C27,-29 15,-21 8,-6 L10,12 Z" fill="#EF476F"/>
+    </g>
+    <g transform="translate(172, 480)">
+      <path d="M-28,6 L-36,-18 L-18,-2 L-16,-30 L-4,-6 L6,-34 L10,-4 L26,-24 L20,6 Z" fill="#F26B8A"/>
+    </g>
+    <g transform="translate(612, 482)">
+      <path d="M-22,6 L-28,-14 L-12,-2 L-10,-26 L0,-4 L10,-24 L12,-2 L26,-14 L20,6 Z" fill="#FF758F"/>
+    </g>
+
+    <!-- Mid & front warm sand dunes -->
+    <path d="M24,478 C110,446 190,468 275,484 C365,498 445,456 540,468 C635,480 715,448 805,468 C865,480 905,468 936,472 L936,512 L24,512 Z" fill="url(#sand-mid)"/>
+    <path d="M24,486 C95,468 185,494 295,490 C405,486 490,472 585,488 C685,504 770,476 865,484 C895,487 918,484 936,482 L936,512 L24,512 Z" fill="url(#sand-front)"/>
+
+    <!-- Tiny sand pebbles -->
+    <ellipse cx="145" cy="494" rx="7" ry="3.2" fill="#E3AD62"/>
+    <ellipse cx="326" cy="495" rx="9" ry="3.5" fill="#DFAA5E"/>
+    <ellipse cx="428" cy="492" rx="6" ry="2.8" fill="#E3AD62"/>
+    <ellipse cx="556" cy="496" rx="8" ry="3" fill="#DFAA5E"/>
+    <ellipse cx="732" cy="495" rx="10" ry="3.6" fill="#E3AD62"/>
+    <ellipse cx="838" cy="494" rx="6" ry="2.6" fill="#DFAA5E"/>
+
+    <!-- Warm coral-terracotta bottom tank rim (echoing aquarium.jpg) -->
+    <rect x="24" y="502" width="912" height="14" fill="url(#rim-grad)"/>
+    <rect x="24" y="502" width="912" height="2" fill="#F9B5A8" fill-opacity="0.55"/>
+
+    <!-- Front glass subtle sheen -->
+    <polygon points="24,64 410,64 210,502 24,502" fill="url(#glass-sheen)"/>
+    <polygon points="485,64 560,64 380,502 315,502" fill="#FFFFFF" fill-opacity="0.03"/>
+  </g>
+
+  <!-- Crisp inner glass border -->
+  <rect x="24" y="64" width="912" height="452" rx="10" fill="none" stroke="#9CE5EE" stroke-opacity="0.42" stroke-width="1.5"/>
+
+  <!-- BADGE_LAYER -->
+</svg>

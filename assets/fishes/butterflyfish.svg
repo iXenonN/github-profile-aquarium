@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -40 120 80" width="120" height="80">
+  <g class="fish-tail" data-pivot="-24,0">
+    <path d="M-22,-5 L-43,-16 C-45,-10 -44,-4 -40,0 C-44,4 -45,10 -43,16 L-22,5 Z" fill="#FFB703"/>
+    <path d="M-24,-3 L-39,-11 C-40,-7 -39,-3 -36,0 C-39,3 -40,7 -39,11 L-24,3 Z" fill="#FFF3B0" fill-opacity="0.65"/>
+    <path d="M-38,-14 L-43,-16 C-45,-10 -44,-4 -40,0 C-44,4 -45,10 -43,16 L-38,14 C-40,9 -39,3 -36,0 C-39,-3 -40,-9 -38,-14 Z" fill="#FB8500"/>
+  </g>
+  <!-- Dorsal & anal fins -->
+  <path d="M-19,-12 C-12,-29 8,-31 20,-16 C8,-18 -6,-17 -19,-12 Z" fill="#FB8500"/>
+  <path d="M-15,-13 C-9,-24 6,-26 16,-16 C6,-17 -5,-16 -15,-13 Z" fill="#FFB703"/>
+  <path d="M-17,12 C-11,27 8,29 19,16 C8,18 -6,17 -17,12 Z" fill="#FB8500"/>
+  <path d="M-14,13 C-8,23 5,24 15,16 C6,17 -5,16 -14,13 Z" fill="#FFB703"/>
+  <!-- Tall oval body -->
+  <path d="M-26,0 C-23,-15 -9,-24 7,-22 C23,-20 35,-8 44,0 C35,8 23,20 7,22 C-9,24 -23,15 -26,0 Z" fill="#FFF3B0"/>
+  <!-- Warm gold upper & lower shading -->
+  <path d="M-25,3 C-19,15 -7,22 8,21 C22,20 34,9 42,1 C31,11 18,15 3,15 C-11,15 -20,10 -25,3 Z" fill="#FFB703" fill-opacity="0.58"/>
+  <!-- Warm amber diagonal stripes -->
+  <path d="M-16,-16 L-11,-19 C-6,-7 -6,7 -11,19 L-16,16 C-12,6 -12,-6 -16,-16 Z" fill="#FB8500"/>
+  <path d="M-4,-22 L2,-22.5 C7,-8 7,8 2,22.5 L-4,22 C1,8 1,-8 -4,-22 Z" fill="#FB8500"/>
+  <path d="M9,-21 L15,-19 C19,-7 19,7 15,19 L9,21 C13,7 13,-7 9,-21 Z" fill="#FB8500"/>
+  <!-- Dark classic butterflyfish eye band -->
+  <path d="M21,-16.5 L26.5,-13.5 C29,-5 29,5 26.5,13.5 L21,16.5 C23.5,6 23.5,-6 21,-16.5 Z" fill="#1B263B"/>
+  <!-- Classic tail decoy eyespot -->
+  <circle cx="-13" cy="-9" r="5.2" fill="#FFF3B0"/>
+  <circle cx="-13" cy="-9" r="3.4" fill="#1B263B"/>
+  <!-- Highlight sheen -->
+  <path d="M-6,-17 C5,-20 16,-18 24,-12 C14,-15 4,-16 -6,-15 Z" fill="#FFFFFF" fill-opacity="0.58"/>
+  <!-- Pectoral fin -->
+  <path d="M10,3 C1,2 -6,8 -2,13 C2,17 11,12 14,6 C15,4 13,3 10,3 Z" fill="#FFD166" fill-opacity="0.88"/>
+  <!-- Slender snout mouth -->
+  <path d="M38,2.5 L43.5,0.5" fill="none" stroke="#1B263B" stroke-width="1.3" stroke-linecap="round"/>
+  <!-- Eye -->
+  <circle cx="25.5" cy="-4.5" r="4.1" fill="#FFFFFF"/>
+  <circle cx="26.5" cy="-4.5" r="2.3" fill="#1B263B"/>
+  <circle cx="27.5" cy="-5.5" r="0.95" fill="#FFFFFF"/>
+</svg>
